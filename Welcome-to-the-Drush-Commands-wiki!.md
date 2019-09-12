@@ -26,7 +26,8 @@ This wiki contains what I believe are important commands to use in terms of deve
 
 # Feature-update
   If you have a feature and you have to change something that is stored in the feature **(e.g you update a View)**, you will need to update it. 
-      ```command: drush feature-update feature_name```
+
+```command: drush feature-update feature_name```
 
 # Feature-revert
   If you make a change like in Feature-update, you can revert it
