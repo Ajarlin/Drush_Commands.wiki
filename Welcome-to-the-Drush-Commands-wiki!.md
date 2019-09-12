@@ -23,3 +23,8 @@ This wiki contains what I believe are important commands to use in terms of deve
       
         ```ex: drush pm-list | grep media```
         It will located Media, Media desk, multlimedia, ......
+
+#Feature-update
+  If you have a feature and you have to change something that is stored in the feature**(e.g you update a View)**, you will need to udpate it. 
+
+      ```command: drush feature-update feature_name
