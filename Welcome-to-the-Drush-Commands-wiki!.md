@@ -47,3 +47,13 @@ This wiki contains what I believe are important commands to use in terms of deve
    If you need to download a new module.
    
 ```drush pm-download project_name```
+
+# pm-enable & pm-disable
+  To enable a recently download module/theme and to disable a particular module
+
+```drush pm-enable project_name```
+```drush pm-disable project_name```
+
+# pm-update
+   To update the Drupal Core
+```drush pm-update```
