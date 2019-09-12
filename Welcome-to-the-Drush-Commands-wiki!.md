@@ -55,6 +55,7 @@ This wiki contains what I believe are important commands to use in terms of deve
 ```drush pm-enable project_name```
 ```drush pm-disable project_name```
 
+# 
 # pm-update pipe
    To update the Drupal core, **it also checks all projects for updates, and then displays a list of all those that are due an update**
 
