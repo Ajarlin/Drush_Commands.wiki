@@ -12,8 +12,8 @@ This wiki contains what I believe are important commands to use in terms of deve
 # pm-list(pml)
   Displays a list of modules and themes that are available for the Drupal Site
   * **Useful to check if a particular module is enabled**
-
-      ```command: drush pm-list```
+ 
+```command: drush pm-list```
      
      * To check if the module exists in the site
 
@@ -56,4 +56,5 @@ This wiki contains what I believe are important commands to use in terms of deve
 
 # pm-update
    To update the Drupal Core
+
 ```drush pm-update```
