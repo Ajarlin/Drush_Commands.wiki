@@ -42,3 +42,8 @@ This wiki contains what I believe are important commands to use in terms of deve
   Allows you to see the value of a variable
           
 ```drush variable_get variable_name```
+
+# pm-download
+   If you need to download a new module.
+   
+```drush pm-download project_name```
