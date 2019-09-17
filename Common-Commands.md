@@ -8,4 +8,7 @@ drush pm-list --status=enabled | grep module_name
 drush pm-list --type=Module --no-core --status=enabled
 ```
 
-Update a module 
+**Update the Core**
+```
+drush @mysite up drupal
+```
