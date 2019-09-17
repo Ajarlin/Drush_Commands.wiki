@@ -12,3 +12,7 @@ drush pm-list --type=Module --no-core --status=enabled
 ```
 drush @mysite up drupal
 ```
+**See All details about the site**
+```
+drush status
+```
